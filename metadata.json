@@ -1,0 +1,6 @@
+{
+  "name": "Social Media Sentiment Demo API",
+  "description": "Multi-agent social media sentiment, trend forecasting, crisis radar, and GEO intelligence platform by VisionTact and Saqib Masood.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

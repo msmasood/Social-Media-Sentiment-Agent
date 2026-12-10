@@ -1,12 +1,15 @@
 # Social Media Sentiment & Trend Analysis Agent (Demo)
 
-Demo pipeline for ingesting small social media samples and running sentiment + topic detection.
+Demo pipeline for ingesting small social media samples and running sentiment scoring (migrated from Python/FastAPI to Node.js/Express).
 
 Quickstart:
 ```bash
-python -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-python src/social/sentiment_demo.py
-uvicorn src.api.app:app --reload --port 8500
+npm install
+npm run dev
 ```
+
+Endpoints:
+- `GET /` — Interactive API demo UI
+- `POST /analyze` — Accepts a JSON array of strings (e.g. `["I love this product!", "This is terrible service."]`) or `{"texts": [...]}`
+- `GET /health` — Health check
+
